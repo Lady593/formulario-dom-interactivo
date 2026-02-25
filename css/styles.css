@@ -1,0 +1,65 @@
+/* ====== ESTILO GENERAL ====== */
+body {
+    background: #f7f9fc;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* ====== CABECERA ====== */
+header {
+    background-color: #007bff;
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+}
+
+/* ====== FORMULARIO ====== */
+#registroForm {
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    padding: 20px;
+    background: white;
+}
+
+#registroForm input:focus,
+#registroForm select:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 4px rgba(0, 123, 255, 0.4);
+}
+
+/* ====== ERRORES ====== */
+.error-text {
+    color: #d62828;
+    font-size: 0.85rem;
+}
+
+/* ====== RESULTADO TARJETA ====== */
+.card {
+    border-radius: 8px;
+    border-left: 4px solid #007bff;
+    background: white;
+    padding: 15px;
+}
+
+/* ====== JSON BOX ====== */
+.json-box {
+    background: #111;
+    color: #00ff8c;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    white-space: pre-wrap;
+}
+
+/* ====== FOOTER ====== */
+footer {
+    background: #003e7e;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+    font-size: 0.9rem;
+    margin-top: 20px;
+}
+.debug-grid {
+    border: 2px dashed #007bff;
+    background: rgba(0, 123, 255, 0.05);
+}
