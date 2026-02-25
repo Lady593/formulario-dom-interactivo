@@ -1,6 +1,6 @@
 # Formulario DOM Interactivo
 
-Formulario web desarrollado con HTML, CSS y JavaScript que permite registrar información del usuario y generar un objeto JSON dinámicamente mediante manipulación del DOM.
+Formulario web desarrollado con HTML, CSS y JavaScript que permite registrar información del usuario y generar un objeto JSON dinámicamente mediante manipulación del DOM. Bootstrap fue utilizado para el diseño visual y la estructura responsiva del formulario.
 
 # Funcionalidades
 - Captura de datos desde un formulario
@@ -14,6 +14,7 @@ Formulario web desarrollado con HTML, CSS y JavaScript que permite registrar inf
 - HTML5
 - CSS3
 - JavaScript (DOM)
+- Bootstrap 5
 
 # Estructura del proyecto
 - index.html
